@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "username": "Ali",
+    "category": "Needs Help",
+    "description": "Injured orange kitten near the night market",
+    "latitude": 3.0319,
+    "longitude": 101.6169,
+    "created_at": "2026-12-17 10:30:00"
+  },
+  {
+    "id": 2,
+    "username": "Siti",
+    "category": "Feeding Spot",
+    "description": "5 cats, fed every evening at 7pm",
+    "latitude": 3.0350,
+    "longitude": 101.6200,
+    "created_at": "2026-12-16 19:05:00"
+  },
+  {
+    "id": 3,
+    "username": "Hazim",
+    "category": "Up for Adoption",
+    "description": "Friendly grey cat, vaccinated. Contact 012-3456789",
+    "latitude": 3.0290,
+    "longitude": 101.6140,
+    "created_at": "2026-12-15 15:20:00"
+  }
+]
