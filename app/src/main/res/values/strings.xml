@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CingSpot</string>
+
+    <string-array name="categories">
+        <item>Needs Help</item>
+        <item>Feeding Spot</item>
+        <item>Up for Adoption</item>
+    </string-array>
+</resources>
